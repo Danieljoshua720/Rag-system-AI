@@ -1,7 +1,7 @@
 <<<<<<< HEAD
 # Rag-system-AI 
 =======
-# 🧠 RAG System — Production Grade
+# 🧠 RAG System — Production Grade 
 
 A full-stack **Retrieval-Augmented Generation (RAG)** system powered by **Groq (llama-3.3-70b-versatile)**, **FAISS**, and **Sentence Transformers** — with a **FastAPI** backend and **React + Vite** frontend.
 
